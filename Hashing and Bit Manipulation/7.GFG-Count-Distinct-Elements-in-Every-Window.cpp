@@ -56,7 +56,10 @@ class Solution {
 
             mp[arr[i]]--;
             if(mp[arr[i]] == 0)
-             count--;
+            {
+                count--;
+                mp.erase(arr[i]);
+            }
 
             i++;
         }
